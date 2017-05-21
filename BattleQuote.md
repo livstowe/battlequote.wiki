@@ -1,9 +1,3 @@
-## Service Proxy
-TODO: Fill this in.
-
-## Service Agent
-TODO: Fill this in.
-
 ## Useful Links
 | Name | Purpose | Link |
 | --- | --- | --- |
