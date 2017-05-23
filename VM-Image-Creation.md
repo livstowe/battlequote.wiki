@@ -29,5 +29,6 @@
 #### Test the Docker CE installation
 `sudo docker run hello-world`
 
-### 6. Detach the disk from the VM instance
-### 7. Create an image from the disk
+### 6. Change the VM settings so the boot disk is not deleted when the instance is deleted
+### 7. Exit, stop, and delete the VM
+### 8. Create an image from the disk
